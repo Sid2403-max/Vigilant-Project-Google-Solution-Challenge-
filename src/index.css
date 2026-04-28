@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background-color: #040C1A; /* Matches Vigilant's dark theme */
+  color: #C8D8F0;
+}
